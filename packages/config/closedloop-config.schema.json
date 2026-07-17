@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://closedloop.dev/schemas/config-v1.json",
+  "title": "ClosedLoop configuration",
+  "type": "object",
+  "required": [
+    "product",
+    "http",
+    "telemetry",
+    "workflow",
+    "agents",
+    "github",
+    "verification",
+    "environments"
+  ],
+  "properties": {
+    "$schema": { "type": "string" },
+    "product": { "type": "object" },
+    "http": { "type": "object" },
+    "telemetry": { "type": "object" },
+    "workflow": { "type": "object" },
+    "agents": { "type": "object" },
+    "github": { "type": "object" },
+    "verification": { "type": "object" },
+    "environments": { "type": "object" }
+  },
+  "additionalProperties": false
+}

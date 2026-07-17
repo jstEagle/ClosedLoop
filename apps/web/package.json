@@ -1,0 +1,32 @@
+{
+  "name": "@closedloop/web",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "vite build",
+    "dev": "vite dev --host 0.0.0.0 --port 3000",
+    "lint": "biome lint src vite.config.ts closedloop.web.config.ts",
+    "test": "node -e \"console.log('No web tests yet')\"",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@closedloop/contracts": "workspace:*",
+    "@tanstack/react-router": "^1.170.18",
+    "@tanstack/react-start": "^1.168.29",
+    "lucide-react": "^1.25.0",
+    "nitro": "^3.0.260610-beta",
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.13",
+    "@types/react": "^19.2.16",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^6.0.3",
+    "typescript": "^6.0.2",
+    "vite": "^8.1.4",
+    "vitest": "^4.1.10"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "@closedloop/worker",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dev": "tsx watch src/index.ts --environment development",
+    "lint": "biome lint src",
+    "start": "node dist/index.js --environment production",
+    "test": "vitest run --passWithNoTests",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@closedloop/agent-runtime": "workspace:*",
+    "@closedloop/config": "workspace:*",
+    "@closedloop/contracts": "workspace:*",
+    "@closedloop/db": "workspace:*",
+    "@closedloop/workflows": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.13",
+    "tsx": "^4.23.1",
+    "typescript": "^6.0.2",
+    "vitest": "^4.1.10"
+  }
+}

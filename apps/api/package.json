@@ -1,0 +1,31 @@
+{
+  "name": "@closedloop/api",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dev": "tsx watch src/index.ts --environment development",
+    "lint": "biome lint src",
+    "start": "node dist/index.js --environment production",
+    "test": "vitest run --passWithNoTests",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@closedloop/config": "workspace:*",
+    "@closedloop/contracts": "workspace:*",
+    "@closedloop/db": "workspace:*",
+    "@closedloop/telemetry-core": "workspace:*",
+    "@closedloop/workflows": "workspace:*",
+    "@fastify/cors": "^11.3.0",
+    "@fastify/rate-limit": "^10.3.0",
+    "fastify": "^5.10.0",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.13",
+    "tsx": "^4.23.1",
+    "typescript": "^6.0.2",
+    "vitest": "^4.1.10"
+  }
+}

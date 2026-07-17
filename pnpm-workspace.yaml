@@ -1,0 +1,11 @@
+packages:
+  - apps/*
+  - packages/*
+
+linkWorkspacePackages: true
+preferWorkspacePackages: true
+strictPeerDependencies: false
+
+allowBuilds:
+  '@clerk/shared': true
+  esbuild: true

@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.output/
+.vinxi/
+.nitro/
+.vercel/
+.railway/
+.turbo/
+coverage/
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
+.closedloop/workspaces/
+*.log
+.DS_Store

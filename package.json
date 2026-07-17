@@ -1,0 +1,28 @@
+{
+  "name": "closedloop",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@11.1.1",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "build": "pnpm -r --if-present build",
+    "check": "pnpm format:check && pnpm lint && pnpm build && pnpm typecheck && pnpm test",
+    "dev": "pnpm --parallel --filter @closedloop/api --filter @closedloop/worker --filter @closedloop/web dev",
+    "dev:api": "pnpm --filter @closedloop/api dev",
+    "dev:web": "pnpm --filter @closedloop/web dev",
+    "dev:worker": "pnpm --filter @closedloop/worker dev",
+    "db:generate": "pnpm --filter @closedloop/db generate",
+    "db:migrate": "pnpm --filter @closedloop/db migrate",
+    "format": "biome check --write .",
+    "format:check": "biome check .",
+    "lint": "pnpm -r --if-present lint",
+    "test": "pnpm -r --if-present test",
+    "typecheck": "pnpm -r --if-present typecheck"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.3.15"
+  }
+}

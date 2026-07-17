@@ -1,0 +1,61 @@
+{
+  "$schema": "./packages/config/closedloop-config.schema.json",
+  "product": {
+    "name": "ClosedLoop",
+    "supportUrl": "https://github.com/jstEagle/ClosedLoop/issues"
+  },
+  "http": {
+    "host": "0.0.0.0",
+    "defaultPort": 4400,
+    "maxEnvelopeBytes": 262144,
+    "allowedOrigins": ["http://localhost:3000", "https://closedloop-nine.vercel.app"]
+  },
+  "telemetry": {
+    "retentionDays": 30,
+    "fingerprintVersion": 1,
+    "sampleRate": 1
+  },
+  "workflow": {
+    "definition": "repair-v1",
+    "autoStart": false,
+    "defaultAutomationMode": "observe",
+    "maxAttemptsPerStep": 2,
+    "stepTimeoutSeconds": 1800,
+    "leaseSeconds": 60,
+    "requireHumanApprovalForMerge": true,
+    "requireHumanApprovalForProduction": true
+  },
+  "agents": {
+    "defaultProvider": "codex",
+    "allowedProviders": ["codex", "claude", "cursor", "scripted"],
+    "sandboxMode": "scripted_only",
+    "defaultModelByProvider": {
+      "codex": "gpt-5.6",
+      "claude": "sonnet",
+      "cursor": "auto",
+      "scripted": "deterministic"
+    },
+    "workspaceRoot": ".closedloop/workspaces",
+    "keepFailedWorkspaces": false,
+    "maxConcurrentRuns": 2
+  },
+  "github": {
+    "branchPrefix": "closedloop/fix-",
+    "openDraftPullRequests": true,
+    "requiredReviewers": 1,
+    "allowDirectPush": false
+  },
+  "verification": {
+    "pollIntervalSeconds": 15,
+    "timeoutSeconds": 900,
+    "requiredHealthySamples": 3
+  },
+  "environments": {
+    "development": {
+      "apiBaseUrl": "http://localhost:4400"
+    },
+    "production": {
+      "apiBaseUrl": "https://api-production-3592.up.railway.app"
+    }
+  }
+}
