@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "title": "ClosedLoop",
+  "description": "A policy-controlled maintenance plane that turns production telemetry into grouped issues and runs auditable AI repair workflows behind explicit safety gates.",
+  "tags": ["TypeScript", "Fastify", "PostgreSQL", "TanStack Start", "AI Agents"],
+  "featured": false,
+  "links": {
+    "demo": "https://closedloop-nine.vercel.app/",
+    "repo": "https://github.com/jstEagle/ClosedLoop"
+  }
+}
